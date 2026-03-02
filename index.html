@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamLight Welfare Society</title>
+    <style>
+        /* CSS Variables based on Logo Colors */
+        :root {
+            --primary-blue: #0A3D91; /* Deep blue from the logo border */
+            --primary-gold: #F5B041; /* Warm gold from the torch */
+            --text-dark: #333;
+            --bg-light: #f4f7f6;
+        }
+
+        /* General Styles */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+
+        /* Navigation Header */
+        header {
+            background: var(--primary-blue);
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .logo {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            border: 2px solid var(--primary-gold);
+        }
+        .logo-container h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: var(--primary-gold);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(10, 61, 145, 0.85), rgba(10, 61, 145, 0.85)), url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1920&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+        .hero h2 {
+            font-size: 2.8rem;
+            margin-bottom: 15px;
+            color: var(--primary-gold);
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary-gold);
+            color: var(--primary-blue);
+            padding: 12px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s, transform 0.2s;
+        }
+        .btn:hover {
+            background: white;
+            transform: translateY(-2px);
+        }
+
+        /* Content Sections */
+        .content-section {
+            padding: 60px 5%;
+            text-align: center;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .content-section h2 {
+            color: var(--primary-blue);
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+        .bg-light {
+            background: var(--bg-light);
+            border-radius: 10px;
+            margin: 40px auto;
+        }
+
+        /* Cards for Credentials */
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            width: 320px;
+            text-align: left;
+            border-top: 5px solid var(--primary-gold);
+        }
+        .card h3 {
+            color: var(--primary-blue);
+            margin-top: 0;
+            border-bottom: 2px solid var(--bg-light);
+            padding-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: #ddd;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="WhatsApp Image 2026-02-23 at 10.31.47 AM.jpeg" alt="DreamLight Welfare Society Logo" class="logo">
+            <h1>DreamLight Welfare Society</h1>
+        </div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#credentials">Credentials</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Illuminating Lives in Uttarakhand</h2>
+        <p>Committed to welfare, education, and social development. Join us in making a difference in Khatima and beyond.</p>
+        <a href="#contact" class="btn">Support Our Mission</a>
+    </section>
+
+    <section id="about" class="content-section">
+        <h2>About Our Society</h2>
+        <p>DreamLight Welfare Society is a dedicated non-governmental organization working relentlessly towards the betterment of society. Led by directors Pravin Kumar Pandey and Deepak Joshi, our vision is to empower communities, provide essential resources, and act as a guiding light for those in need across the state of Uttarakhand.</p>
+    </section>
+
+    <section id="credentials" class="content-section bg-light">
+        <h2>Official Credentials</h2>
+        <p>We operate with full transparency as a legally registered welfare entity.</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Society Registration</h3>
+                [cite_start]<p><strong>Registration Number:</strong> UK06708102025015348 [cite: 13]</p>
+                [cite_start]<p><strong>Date of Incorporation:</strong> 06-Oct-2025 [cite: 16, 32]</p>
+            </div>
+            <div class="card">
+                <h3>Tax & Identity</h3>
+                [cite_start]<p><strong>PAN:</strong> AALAD8612M [cite: 28]</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content-section">
+        <h2>Contact & Location</h2>
+        <p>If you wish to contribute or learn more about our upcoming initiatives, please visit or write to us.</p>
+        <div class="card" style="margin: 20px auto; text-align: center;">
+            <h3>Registered Office</h3>
+            <p>C/o Mrs Vimla Devi W/o Ramesh Singh,<br>
+               Chandra Vatika, Khatima,<br>
+               [cite_start]Udham Singh Nagar, Uttarakhand 262308 [cite: 14]</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 DreamLight Welfare Society. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
